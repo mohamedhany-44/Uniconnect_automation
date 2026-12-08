@@ -1,0 +1,36 @@
+# ---- Maven ----
+target/
+!.mvn/wrapper/maven-wrapper.jar
+dependency-reduced-pom.xml
+
+# ---- Test output / reports ----
+test-output/
+testng-results.xml
+target/reports/
+screenshots/
+*.png.orig
+
+# ---- Drivers (Selenium Manager downloads them automatically) ----
+drivers/
+*.exe
+msedgedriver
+geckodriver
+chromedriver
+
+# ---- IDE ----
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+nbproject/
+
+# ---- OS / logs ----
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+qa.log
